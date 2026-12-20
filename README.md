@@ -1,5 +1,7 @@
 # MPC Framework
 
+[![tests](https://github.com/jdkamp/mpc-framework/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jdkamp/mpc-framework/actions/workflows/ci.yml)
+
 A generic Model Predictive Control (MPC) framework in C++17 that bridges classical Stochastic MPC with handling data-driven uncertainty.
 
 ## Motivation
